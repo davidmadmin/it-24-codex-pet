@@ -6,6 +6,17 @@ development, operational analytics, and warehouse automation.
 
 ![IT-24 animation contact sheet](previews/contact-sheet.png)
 
+## Version 1.1
+
+The natural-motion update keeps IT-24's visual design while improving animation
+continuity:
+
+- Pointer hover now triggers an attentive ready stance instead of a hand wave.
+- The hop uses compression, lift, apex, landing, and recovery at stable scale.
+- Failure shows brief disappointment followed by a composed recovery.
+- Active work connects research, statistics, and coding as one planted motion.
+- Review moves continuously from inspection to presenting the attached display.
+
 ## Active Work Loop
 
 Codex exposes one generic active-work state to pets. IT-24 uses its six frames
@@ -48,7 +59,7 @@ In Codex, open **Settings > Appearance > Pets**, refresh custom pets, and select
 | `idle` | 6 | Codex is inactive or ready |
 | `running-right` | 8 | The overlay pet moves right |
 | `running-left` | 8 | The overlay pet moves left |
-| `waving` | 4 | Greeting or app-controlled attention gesture |
+| `waving` | 4 | Pointer hover; attentive ready stance |
 | `jumping` | 5 | App-controlled positive/reactive movement |
 | `failed` | 8 | A task fails, is blocked, or is cancelled |
 | `waiting` | 6 | Codex needs approval, clarification, or user input |
@@ -88,6 +99,7 @@ The included atlas passed:
 - Transparent-pixel residue checks.
 - Per-frame component inspection.
 - Visual consistency and animation-state review.
+- Loop, baseline, apparent-scale, and first-to-last transition review.
 
 See `qa/validation.json` and `qa/review.json`.
 

@@ -8,10 +8,10 @@ Identity: same pet in every frame: Compact professional autonomous robot compani
 Style: Pet-safe sprite: compact full-body mascot, readable in a 192x208 cell, clear silhouette, simple face, stable palette/materials, and crisp edges for chroma-key extraction. Style `3d-toy`: Stylized 3D toy mascot with smooth rounded forms, simple materials, clear silhouette, and no photoreal complexity. User style notes: Premium European industrial product-design render, readable at tiny pet size, softened geometry, matte surfaces, no text, no scenery, no detached UI panels, no shadows..
 Animation continuity: keep apparent pet scale and baseline stable within the row unless the state itself intentionally changes vertical position, such as `jumping`. Move the pose within the slot instead of redrawing the pet larger or smaller frame to frame.
 
-State action: Greeting loop: paw or limb down, raised, tilted, and returning in a friendly attention gesture.
+State action: Pointer-hover ready stance: neutral posture, restrained eye and head acknowledgement, slight torso straightening with hands adjusting toward an attentive neutral position, then settling close to the opening pose.
 
 State requirements:
-- Show the greeting through paw, hand, wing, or limb pose only.
-- Do not draw wave marks, motion arcs, lines, sparkles, symbols, or floating effects around the gesture.
+- Do not raise a hand in a greeting wave.
+- Keep the response calm and mechanical, with small servo-like anticipation and follow-through.
 
 Clean extraction: crisp opaque edges, safe padding, no scenery, text, guide marks, checkerboard, shadows, glows, motion blur, speed lines, dust, detached effects, stray pixels, or chroma-key colors inside the pet.

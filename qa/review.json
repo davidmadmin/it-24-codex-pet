@@ -2,106 +2,118 @@
   "ok": true,
   "frames_root": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames",
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "idle used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "running-right used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "running-left used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "waving used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "jumping used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "failed used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "waiting used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "running used extraction method stable-slots; confirm motion playback remains stable and unclipped",
+    "review used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+  ],
   "rows": [
     {
       "state": "idle",
       "expected_frames": 6,
       "actual_frames": 6,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "idle used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/idle/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17731,
+          "nontransparent_pixels": 17239,
           "bbox": [
-            33,
+            32,
             5,
-            159,
+            160,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 287
+          "chroma_adjacent_pixels": 313
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/idle/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17687,
+          "nontransparent_pixels": 17248,
           "bbox": [
-            33,
+            32,
             5,
-            159,
+            160,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 267
+          "chroma_adjacent_pixels": 312
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/idle/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17809,
+          "nontransparent_pixels": 17251,
           "bbox": [
             32,
             5,
-            159,
+            160,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 315
+          "chroma_adjacent_pixels": 305
         },
         {
           "index": 3,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/idle/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17574,
+          "nontransparent_pixels": 17238,
           "bbox": [
-            33,
+            32,
             5,
-            158,
+            160,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 292
+          "chroma_adjacent_pixels": 310
         },
         {
           "index": 4,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/idle/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17566,
+          "nontransparent_pixels": 17218,
           "bbox": [
-            33,
+            32,
             5,
-            158,
+            160,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 289
+          "chroma_adjacent_pixels": 293
         },
         {
           "index": 5,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/idle/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 17573,
+          "nontransparent_pixels": 17215,
           "bbox": [
-            33,
+            32,
             5,
-            158,
+            160,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 291
+          "chroma_adjacent_pixels": 312
         }
       ]
     },
@@ -109,130 +121,132 @@
       "state": "running-right",
       "expected_frames": 8,
       "actual_frames": 8,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "running-right used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 15943,
+          "nontransparent_pixels": 15158,
           "bbox": [
-            26,
+            25,
             5,
             165,
-            203
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 363
+          "chroma_adjacent_pixels": 359
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16536,
+          "nontransparent_pixels": 15066,
           "bbox": [
             25,
             5,
-            167,
-            203
+            165,
+            198
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 409
+          "chroma_adjacent_pixels": 374
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 15915,
+          "nontransparent_pixels": 14583,
           "bbox": [
-            25,
-            5,
-            166,
-            203
+            26,
+            8,
+            165,
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 368
+          "chroma_adjacent_pixels": 310
         },
         {
           "index": 3,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16678,
+          "nontransparent_pixels": 14785,
           "bbox": [
-            24,
-            5,
-            167,
-            203
+            26,
+            8,
+            165,
+            199
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 404
+          "chroma_adjacent_pixels": 350
         },
         {
           "index": 4,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16143,
+          "nontransparent_pixels": 14980,
           "bbox": [
             25,
-            5,
-            167,
+            8,
+            166,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 383
+          "chroma_adjacent_pixels": 365
         },
         {
           "index": 5,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16294,
+          "nontransparent_pixels": 14864,
           "bbox": [
             25,
-            5,
-            167,
+            10,
+            165,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 408
+          "chroma_adjacent_pixels": 369
         },
         {
           "index": 6,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/06.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16395,
+          "nontransparent_pixels": 15067,
           "bbox": [
-            24,
-            5,
-            167,
+            25,
+            10,
+            166,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 399
+          "chroma_adjacent_pixels": 348
         },
         {
           "index": 7,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-right/07.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16216,
+          "nontransparent_pixels": 14412,
           "bbox": [
-            23,
-            5,
-            169,
+            25,
+            13,
+            166,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 387
+          "chroma_adjacent_pixels": 336
         }
       ]
     },
@@ -240,130 +254,132 @@
       "state": "running-left",
       "expected_frames": 8,
       "actual_frames": 8,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "running-left used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14080,
+          "nontransparent_pixels": 12802,
           "bbox": [
-            26,
+            28,
             5,
-            165,
-            203
+            164,
+            199
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 362
+          "chroma_adjacent_pixels": 297
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13769,
+          "nontransparent_pixels": 12409,
           "bbox": [
-            30,
-            5,
+            31,
+            6,
             161,
-            203
+            199
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 346
+          "chroma_adjacent_pixels": 299
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13751,
+          "nontransparent_pixels": 12245,
           "bbox": [
-            31,
-            5,
-            161,
-            203
+            32,
+            8,
+            160,
+            200
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 365
+          "chroma_adjacent_pixels": 284
         },
         {
           "index": 3,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13513,
+          "nontransparent_pixels": 12172,
           "bbox": [
-            31,
-            5,
-            161,
-            203
+            32,
+            7,
+            160,
+            200
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 340
+          "chroma_adjacent_pixels": 271
         },
         {
           "index": 4,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14157,
+          "nontransparent_pixels": 12393,
           "bbox": [
-            28,
+            30,
             5,
-            163,
-            203
+            162,
+            194
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 366
+          "chroma_adjacent_pixels": 295
         },
         {
           "index": 5,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13122,
+          "nontransparent_pixels": 12219,
           "bbox": [
             31,
-            5,
-            160,
-            203
+            6,
+            161,
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 306
+          "chroma_adjacent_pixels": 274
         },
         {
           "index": 6,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/06.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13405,
+          "nontransparent_pixels": 12335,
           "bbox": [
             29,
-            5,
+            8,
             163,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 334
+          "chroma_adjacent_pixels": 292
         },
         {
           "index": 7,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running-left/07.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13734,
+          "nontransparent_pixels": 12323,
           "bbox": [
-            30,
-            5,
-            161,
-            203
+            31,
+            9,
+            160,
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 332
+          "chroma_adjacent_pixels": 280
         }
       ]
     },
@@ -371,62 +387,49 @@
       "state": "waving",
       "expected_frames": 4,
       "actual_frames": 4,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "waving used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waving/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13843,
+          "nontransparent_pixels": 14711,
           "bbox": [
-            33,
+            37,
             5,
-            158,
+            154,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 196
+          "chroma_adjacent_pixels": 165
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waving/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13539,
+          "nontransparent_pixels": 14560,
           "bbox": [
-            37,
+            39,
             5,
-            155,
+            152,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 167
+          "chroma_adjacent_pixels": 149
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waving/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13345,
-          "bbox": [
-            38,
-            5,
-            153,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 153
-        },
-        {
-          "index": 3,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waving/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13677,
+          "nontransparent_pixels": 14075,
           "bbox": [
             42,
             5,
@@ -434,7 +437,22 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 163
+          "chroma_adjacent_pixels": 142
+        },
+        {
+          "index": 3,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waving/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14702,
+          "bbox": [
+            37,
+            6,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 171
         }
       ]
     },
@@ -442,85 +460,87 @@
       "state": "jumping",
       "expected_frames": 5,
       "actual_frames": 5,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "jumping used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/jumping/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20551,
+          "nontransparent_pixels": 6502,
           "bbox": [
-            5,
-            5,
-            187,
-            202
+            52,
+            82,
+            139,
+            203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 371
+          "chroma_adjacent_pixels": 113
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/jumping/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16872,
+          "nontransparent_pixels": 6410,
           "bbox": [
-            12,
-            5,
-            179,
-            203
+            52,
+            31,
+            138,
+            169
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 319
+          "chroma_adjacent_pixels": 76
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/jumping/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16318,
+          "nontransparent_pixels": 6335,
           "bbox": [
-            20,
+            54,
             5,
-            172,
-            203
+            137,
+            140
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 289
+          "chroma_adjacent_pixels": 74
         },
         {
           "index": 3,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/jumping/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16543,
+          "nontransparent_pixels": 6219,
           "bbox": [
-            16,
-            5,
-            176,
-            203
+            53,
+            41,
+            138,
+            176
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 305
+          "chroma_adjacent_pixels": 68
         },
         {
           "index": 4,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/jumping/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 15595,
+          "nontransparent_pixels": 6444,
           "bbox": [
-            36,
-            5,
-            156,
+            52,
+            82,
+            139,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 289
+          "chroma_adjacent_pixels": 86
         }
       ]
     },
@@ -528,130 +548,132 @@
       "state": "failed",
       "expected_frames": 8,
       "actual_frames": 8,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "failed used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 13808,
+          "nontransparent_pixels": 16615,
           "bbox": [
-            47,
+            35,
             5,
-            144,
+            157,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 326
+          "chroma_adjacent_pixels": 410
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14210,
+          "nontransparent_pixels": 16394,
           "bbox": [
-            46,
+            36,
             5,
-            145,
+            156,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 339
+          "chroma_adjacent_pixels": 428
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14640,
+          "nontransparent_pixels": 15829,
           "bbox": [
-            45,
-            5,
-            146,
+            37,
+            9,
+            155,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 381
+          "chroma_adjacent_pixels": 408
         },
         {
           "index": 3,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 15550,
+          "nontransparent_pixels": 15159,
           "bbox": [
-            42,
-            5,
-            149,
-            203
+            38,
+            14,
+            154,
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 425
+          "chroma_adjacent_pixels": 402
         },
         {
           "index": 4,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 16429,
+          "nontransparent_pixels": 15036,
           "bbox": [
-            41,
-            5,
-            151,
-            203
+            38,
+            16,
+            154,
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 440
+          "chroma_adjacent_pixels": 389
         },
         {
           "index": 5,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 18026,
+          "nontransparent_pixels": 15479,
           "bbox": [
             37,
-            5,
+            12,
             155,
-            203
+            202
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 435
+          "chroma_adjacent_pixels": 404
         },
         {
           "index": 6,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/06.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 20369,
+          "nontransparent_pixels": 15846,
           "bbox": [
-            36,
-            5,
+            37,
+            9,
             155,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 407
+          "chroma_adjacent_pixels": 450
         },
         {
           "index": 7,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/failed/07.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 22051,
+          "nontransparent_pixels": 16360,
           "bbox": [
-            27,
-            9,
-            164,
-            198
+            36,
+            5,
+            156,
+            203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 175
+          "chroma_adjacent_pixels": 419
         }
       ]
     },
@@ -659,264 +681,64 @@
       "state": "waiting",
       "expected_frames": 6,
       "actual_frames": 6,
-      "extraction_method": "components",
+      "extraction_method": "stable-slots",
       "ok": true,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "waiting used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
       "frames": [
         {
           "index": 0,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14493,
+          "nontransparent_pixels": 13723,
           "bbox": [
-            49,
-            5,
-            143,
+            48,
+            6,
+            144,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 191
+          "chroma_adjacent_pixels": 186
         },
         {
           "index": 1,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14131,
+          "nontransparent_pixels": 13511,
           "bbox": [
-            48,
-            5,
-            143,
+            47,
+            6,
+            145,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 213
+          "chroma_adjacent_pixels": 201
         },
         {
           "index": 2,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14458,
+          "nontransparent_pixels": 14093,
           "bbox": [
-            49,
+            47,
             5,
-            143,
+            145,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 187
+          "chroma_adjacent_pixels": 211
         },
         {
           "index": 3,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14636,
-          "bbox": [
-            46,
-            5,
-            146,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 185
-        },
-        {
-          "index": 4,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 14291,
-          "bbox": [
-            49,
-            5,
-            142,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 212
-        },
-        {
-          "index": 5,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/05.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 14866,
-          "bbox": [
-            46,
-            5,
-            146,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 203
-        }
-      ]
-    },
-    {
-      "state": "running",
-      "expected_frames": 6,
-      "actual_frames": 6,
-      "extraction_method": "components",
-      "ok": true,
-      "errors": [],
-      "warnings": [],
-      "frames": [
-        {
-          "index": 0,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/00.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 14991,
-          "bbox": [
-            38,
-            5,
-            154,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 208
-        },
-        {
-          "index": 1,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13491,
-          "bbox": [
-            47,
-            5,
-            145,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 177
-        },
-        {
-          "index": 2,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13221,
-          "bbox": [
-            49,
-            5,
-            143,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 177
-        },
-        {
-          "index": 3,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13352,
-          "bbox": [
-            47,
-            5,
-            145,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 186
-        },
-        {
-          "index": 4,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/04.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 12999,
-          "bbox": [
-            50,
-            5,
-            141,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 185
-        },
-        {
-          "index": 5,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/05.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13420,
-          "bbox": [
-            47,
-            5,
-            145,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 186
-        }
-      ]
-    },
-    {
-      "state": "review",
-      "expected_frames": 6,
-      "actual_frames": 6,
-      "extraction_method": "components",
-      "ok": true,
-      "errors": [],
-      "warnings": [],
-      "frames": [
-        {
-          "index": 0,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/00.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13685,
-          "bbox": [
-            43,
-            5,
-            148,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 151
-        },
-        {
-          "index": 1,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/01.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 12445,
-          "bbox": [
-            53,
-            5,
-            138,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 145
-        },
-        {
-          "index": 2,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/02.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13921,
-          "bbox": [
-            41,
-            5,
-            150,
-            203
-          ],
-          "edge_pixels": 0,
-          "chroma_adjacent_pixels": 169
-        },
-        {
-          "index": 3,
-          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/03.png",
-          "width": 192,
-          "height": 208,
-          "nontransparent_pixels": 13541,
+          "nontransparent_pixels": 14298,
           "bbox": [
             45,
             5,
@@ -924,37 +746,243 @@
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 142
+          "chroma_adjacent_pixels": 179
+        },
+        {
+          "index": 4,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13794,
+          "bbox": [
+            48,
+            6,
+            144,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 219
+        },
+        {
+          "index": 5,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/waiting/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14349,
+          "bbox": [
+            45,
+            6,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 225
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "stable-slots",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "running used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16729,
+          "bbox": [
+            36,
+            5,
+            156,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 339
+        },
+        {
+          "index": 1,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15447,
+          "bbox": [
+            38,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 255
+        },
+        {
+          "index": 2,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15568,
+          "bbox": [
+            41,
+            5,
+            151,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 267
+        },
+        {
+          "index": 3,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14993,
+          "bbox": [
+            42,
+            7,
+            150,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 268
+        },
+        {
+          "index": 4,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14463,
+          "bbox": [
+            45,
+            7,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 225
+        },
+        {
+          "index": 5,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/running/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16368,
+          "bbox": [
+            36,
+            5,
+            156,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 302
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "stable-slots",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "review used extraction method stable-slots; confirm motion playback remains stable and unclipped"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14232,
+          "bbox": [
+            37,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 233
+        },
+        {
+          "index": 1,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12854,
+          "bbox": [
+            42,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 211
+        },
+        {
+          "index": 2,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12351,
+          "bbox": [
+            45,
+            8,
+            146,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 3,
+          "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13300,
+          "bbox": [
+            33,
+            6,
+            158,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 220
         },
         {
           "index": 4,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 12730,
+          "nontransparent_pixels": 12685,
           "bbox": [
-            50,
-            5,
-            141,
+            43,
+            6,
+            148,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 124
+          "chroma_adjacent_pixels": 199
         },
         {
           "index": 5,
           "file": "/Users/david/Documents/Codex/2026-06-12/create-a-pet-based-on-what/outputs/it-24-source/run/frames/review/05.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 12740,
+          "nontransparent_pixels": 14081,
           "bbox": [
-            51,
+            37,
             5,
-            140,
+            153,
             203
           ],
           "edge_pixels": 0,
-          "chroma_adjacent_pixels": 146
+          "chroma_adjacent_pixels": 239
         }
       ]
     }
